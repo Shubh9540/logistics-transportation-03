@@ -1,0 +1,394 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Outfit"
+    },
+    "Footer": {
+      "logoLight": "/main logo/swiftfreight-logo-light.svg",
+      "logoAlt": "SwiftFreight",
+      "description": "End-to-end ocean, air, rail, and ground freight logistics engineered for speed, visibility, and on-time global delivery.",
+      "pagesTitle": "Quick Links",
+      "pagesLinks": [
+        {
+          "label": "Home",
+          "href": "/#hero"
+        },
+        {
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "label": "Services",
+          "href": "/#services"
+        },
+        {
+          "label": "Gallery",
+          "href": "/#gallery"
+        },
+        {
+          "label": "Contact",
+          "href": "/#contact"
+        }
+      ],
+      "contactTitle": "Contact",
+      "address": "123 Main St, New York, NY, USA",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "newsletterTitle": "Stay Connected",
+      "newsletterPlaceholder": "Enter your email",
+      "newsletterSuccess": "Thank you for subscribing to freight updates.",
+      "socialLinks": [
+        {
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "/#contact"
+        },
+        {
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "/#contact"
+        },
+        {
+          "platform": "twitter",
+          "label": "Twitter",
+          "href": "/#contact"
+        },
+        {
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "/#contact"
+        }
+      ],
+      "copyrightText": "© 2026 SwiftFreight. All Rights Reserved.",
+      "poweredByLabel": "Lestow",
+      "poweredByUrl": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "LogisticsTransportation": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "LogisticsTransportationHeader2": {
+              "logoDark": "/main logo/swiftfreight-logo-dark.svg",
+              "logoAlt": "SwiftFreight",
+              "navLinks": [
+                {
+                  "label": "Home",
+                  "href": "/#hero"
+                },
+                {
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "label": "Services",
+                  "href": "/#services"
+                },
+                {
+                  "label": "Gallery",
+                  "href": "/#gallery"
+                },
+                {
+                  "label": "Solutions",
+                  "href": "/#solutions"
+                },
+                {
+                  "label": "Testimonials",
+                  "href": "/#testimonials"
+                },
+                {
+                  "label": "FAQ",
+                  "href": "/#faq"
+                }
+              ],
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "LogisticsTransportationHero2": {
+              "headline": "GLOBAL FREIGHT BUILT FOR PRECISION & SPEED",
+              "subtitle": "Seamless multimodal transportation, real-time cargo tracking, and dedicated supply chain coordination across air, sea, and land.",
+              "primaryCtaLabel": "Request Quote",
+              "primaryCtaHref": "/#contact",
+              "image": "/images/cargo-hero-courier.jpg",
+              "imageAlt": "SwiftFreight courier holding a shipping parcel in a modern logistics hub"
+            }
+          }
+        },
+        "Counter": {
+          "variants": {
+            "LogisticsTransportationCounter2": {
+              "stats": [
+                {
+                  "value": "60+",
+                  "label": "Logistics Specialists"
+                },
+                {
+                  "value": "53+",
+                  "label": "Global Trade Routes"
+                },
+                {
+                  "value": "3K+",
+                  "label": "Monthly Shipments"
+                },
+                {
+                  "value": "1K+",
+                  "label": "Verified Client Reviews"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "LogisticsTransportationServices2": {
+              "title": "Services Tailored To Your Cargo Needs",
+              "subtitle": "Flexible door-to-door freight forwarding designed for manufacturers, retailers, and global enterprises.",
+              "items": [
+                {
+                  "number": "01",
+                  "icon": "truck",
+                  "title": "Express Ground & Fleet Distribution",
+                  "description": "Dedicated FTL and LTL trucking corridors with GPS visibility, temperature control, and guaranteed transit windows.",
+                  "href": "/#contact"
+                },
+                {
+                  "number": "02",
+                  "icon": "ship",
+                  "title": "Ocean Container Freight Forwarding",
+                  "description": "Cost-effective FCL and LCL sea cargo solutions with customs brokerage and port-to-warehouse coordination.",
+                  "href": "/#contact"
+                },
+                {
+                  "number": "03",
+                  "icon": "plane",
+                  "title": "Priority Air Cargo & Customs",
+                  "description": "Time-critical international air freight backed by rapid clearance and secure handling for high-value shipments.",
+                  "href": "/#contact"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "LogisticsTransportationAboutUs2": {
+              "title": "Delivering Promises, Not Just Packages",
+              "description": "With over fifteen years of freight engineering experience, SwiftFreight connects suppliers, ports, and distribution centers into one transparent, dependable network. Every pallet and container is monitored around the clock so your inventory arrives on schedule.",
+              "ctaLabel": "Read More",
+              "ctaHref": "/#solutions",
+              "experienceNumber": "15+",
+              "experienceLabel": "Years of Experience",
+              "image": "/images/cargo-about-team.jpg",
+              "imageAlt": "Two logistics coordinators reviewing freight routes on a laptop"
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "LogisticsTransportationGallery2": {
+              "title": "Our Gallery",
+              "subtitle": "Inside our port terminals, ocean vessels, air freight hubs, and intermodal rail corridors.",
+              "items": [
+                {
+                  "image": "/images/cargo-gallery-port.jpg",
+                  "alt": "Aerial view of international container port terminal at golden hour",
+                  "caption": "Deep-Water Container Terminal Operations"
+                },
+                {
+                  "image": "/images/cargo-gallery-ship.jpg",
+                  "alt": "Ocean freight container ship cruising across calm blue sea",
+                  "caption": "Transoceanic Vessel Routing"
+                },
+                {
+                  "image": "/images/cargo-gallery-air.jpg",
+                  "alt": "Cargo freighter aircraft loading pallets on tarmac at sunset",
+                  "caption": "Priority Air Freight Loading"
+                },
+                {
+                  "image": "/images/cargo-gallery-rail.jpg",
+                  "alt": "Intermodal freight train carrying shipping containers",
+                  "caption": "Cross-Continental Rail Corridors"
+                }
+              ]
+            }
+          }
+        },
+        "Solutions": {
+          "variants": {
+            "LogisticsTransportationSolutions2": {
+              "title": "Logistically Delivering Seamless Global Freight",
+              "description": "From automated warehouse cross-docking to final-mile fleet dispatch, our integrated network eliminates bottlenecks and lowers landed costs.",
+              "topImage": "/images/cargo-gallery-ship.jpg",
+              "topImageAlt": "Global ocean container carrier vessel",
+              "darkCardTitle": "Navigate Complex Supply Chains",
+              "darkCardDescription": "Real-time milestone alerts, digital bills of lading, and proactive route optimization.",
+              "tallImage": "/images/cargo-solutions-fleet.jpg",
+              "tallImageAlt": "Aerial view of semi-truck navigating container yard",
+              "highlightMetric": "10+",
+              "highlightLabel": "Years of Freight Excellence",
+              "featureTitle": "Smart Cargo Warehousing",
+              "featureDescription": "Climate-ready storage, barcode inventory control, and rapid order fulfillment tailored to your volume.",
+              "featureImage": "/images/cargo-solutions-warehouse.jpg",
+              "featureImageAlt": "Warehouse specialist inspecting palletized cargo with tablet",
+              "featureCtaLabel": "Read More",
+              "featureCtaHref": "/#contact"
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "LogisticsTransportationTestimonials2": {
+              "title": "Clients Testimonial",
+              "subtitle": "Trusted by supply chain leaders and high-growth commerce teams worldwide.",
+              "items": [
+                {
+                  "quote": "SwiftFreight cut our port-to-warehouse transit times by 28% while giving our operations team complete visibility across every container.",
+                  "name": "Daniel Brooks",
+                  "role": "VP of Supply Chain, Apex Manufacturing",
+                  "avatar": "/images/cargo-client-1.jpg",
+                  "rating": 5
+                },
+                {
+                  "quote": "Their customs brokerage and dedicated air freight desk rescued our peak-season launch with zero delays and transparent pricing.",
+                  "name": "Claire Bennett",
+                  "role": "Operations Director, Horizon Retail",
+                  "avatar": "/images/cargo-client-2.jpg",
+                  "rating": 5
+                },
+                {
+                  "quote": "From LTL regional trucking to full ocean charters, SwiftFreight consistently delivers on schedule with proactive communication.",
+                  "name": "Robert Hayes",
+                  "role": "Founder, Atlas Industrial",
+                  "avatar": "/images/cargo-client-3.jpg",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "LogisticsTransportationFaq2": {
+              "title": "Frequently Asked Questions",
+              "subtitle": "Clear answers about transit times, customs clearance, cargo insurance, and tracking.",
+              "items": [
+                {
+                  "number": "01",
+                  "question": "How can I track my freight shipment in real time?",
+                  "answer": "Every shipment receives a live tracking ID upon dispatch. You can monitor GPS coordinates, customs milestones, and estimated arrival times 24/7 through our client portal."
+                },
+                {
+                  "number": "02",
+                  "question": "Do you handle international customs clearance and documentation?",
+                  "answer": "Yes. Our licensed customs brokers manage commercial invoices, HS tariff classification, import/export declarations, and bonded transit so your cargo clears borders smoothly."
+                },
+                {
+                  "number": "03",
+                  "question": "What is the difference between FTL, LTL, and FCL shipping?",
+                  "answer": "FTL (Full Truckload) and FCL (Full Container Load) reserve the entire trailer or container for your cargo, while LTL and LCL consolidate smaller palletized loads to reduce shipping costs."
+                },
+                {
+                  "number": "04",
+                  "question": "Is cargo insurance included for high-value shipments?",
+                  "answer": "All-risk marine and transit cargo insurance can be added to any quote in seconds, covering full replacement value from origin pickup to final dock delivery."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "LogisticsTransportationContact2": {
+              "title": "Get In Touch",
+              "description": "Request a tailored freight quote or speak with a logistics specialist about your next domestic or international shipment.",
+              "contactItems": [
+                {
+                  "type": "phone",
+                  "label": "Need help?",
+                  "value": "+1 00000 00000",
+                  "href": "tel:+10000000000"
+                },
+                {
+                  "type": "address",
+                  "label": "Location",
+                  "value": "123 Main St, New York, NY, USA",
+                  "href": "/#contact"
+                },
+                {
+                  "type": "email",
+                  "label": "Email",
+                  "value": "info@xyz.com",
+                  "href": "mailto:info@xyz.com"
+                }
+              ],
+              "namePlaceholder": "Your Name",
+              "emailPlaceholder": "Email Address",
+              "optionPlaceholder": "Choose a Freight Service",
+              "options": [
+                "Express Ground & Fleet (FTL / LTL)",
+                "Ocean Container Freight (FCL / LCL)",
+                "Priority Air Cargo",
+                "Warehousing & Fulfillment"
+              ],
+              "messagePlaceholder": "Tell us about origin, destination, and cargo weight...",
+              "submitLabel": "Send Request",
+              "successMessage": "Thank you! Our freight desk will send your custom quote shortly.",
+              "image": "/images/cargo-contact-delivery.jpg",
+              "imageAlt": "SwiftFreight delivery specialist carrying a shipping box"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "LogisticsTransportationHero2"
+        },
+        {
+          "key": "Counter",
+          "component": "LogisticsTransportationCounter2"
+        },
+        {
+          "key": "Services",
+          "component": "LogisticsTransportationServices2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "LogisticsTransportationAboutUs2"
+        },
+        {
+          "key": "Gallery",
+          "component": "LogisticsTransportationGallery2"
+        },
+        {
+          "key": "Solutions",
+          "component": "LogisticsTransportationSolutions2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "LogisticsTransportationTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "LogisticsTransportationFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "LogisticsTransportationContact2"
+        }
+      ]
+    }
+  }
+}

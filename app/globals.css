@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Logistics & Transportation Brand Palette (Maritime Navy + Cargo Orange) */
+  --color-primary: #e85d04;
+  --color-primary-dark: #0f2537;
+  --color-primary-deep: #091724;
+  --color-primary-hover: #d05000;
+  --color-primary-soft: #fff3eb;
+  --color-accent: #0284c7;
+
+  /* Typography Colors */
+  --color-heading: #0f172a;
+  --color-text: #334155;
+  --color-text-muted: #64748b;
+
+  /* Surfaces, Borders & Shadows */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #f4f7fa;
+  --color-card: #ffffff;
+  --color-border: #e2e8f0;
+  --color-shadow: rgba(15, 37, 55, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 90px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display-site, 'Outfit', system-ui, sans-serif);
+}
+
+.hero-surface {
+  background: linear-gradient(135deg, var(--color-bg-soft) 0%, var(--color-bg-main) 55%, var(--color-primary-soft) 100%);
+}
