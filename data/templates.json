@@ -361,12 +361,12 @@
           "component": "LogisticsTransportationCounter2"
         },
         {
-          "key": "Services",
-          "component": "LogisticsTransportationServices2"
-        },
-        {
           "key": "AboutUs",
           "component": "LogisticsTransportationAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "LogisticsTransportationServices2"
         },
         {
           "key": "Gallery",
