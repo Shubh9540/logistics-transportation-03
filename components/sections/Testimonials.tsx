@@ -44,11 +44,11 @@ export function Testimonials({ data }: TestimonialsProps) {
         <div className="max-w-3xl mx-auto">
           {isSlider ? (
             <>
-              <div ref={emblaRef} className="overflow-hidden">
+              <div ref={emblaRef} className="overflow-hidden -mx-4 -my-6">
                 <div className="flex">
                   {data.items.map((item, idx) => (
-                    <div key={`${item.name}-${idx}`} className="min-w-0 shrink-0 basis-full px-1">
-                      <div className="relative rounded-3xl border border-[var(--color-border)] bg-[var(--color-card)] p-7 sm:p-10 shadow-[0_14px_40px_var(--color-shadow)]">
+                    <div key={`${item.name}-${idx}`} className="min-w-0 shrink-0 basis-full px-4 py-6">
+                      <div className="relative rounded-3xl border border-[var(--color-border)] bg-[var(--color-card)] p-7 sm:p-10 shadow-[0_0_32px_var(--color-shadow)]">
                         <div className="flex items-center justify-between gap-4 mb-5">
                           <div className="flex items-center gap-1 text-amber-500">
                             {Array.from({ length: item.rating }).map((_, sIdx) => (
@@ -123,7 +123,7 @@ export function Testimonials({ data }: TestimonialsProps) {
             data.items.map((item, idx) => (
               <div
                 key={`${item.name}-${idx}`}
-                className="relative rounded-3xl border border-[var(--color-border)] bg-[var(--color-card)] p-7 sm:p-10 shadow-[0_14px_40px_var(--color-shadow)]"
+                className="relative rounded-3xl border border-[var(--color-border)] bg-[var(--color-card)] p-7 sm:p-10 shadow-[0_0_32px_var(--color-shadow)]"
               >
                 <div className="flex items-center justify-between gap-4 mb-5">
                   <div className="flex items-center gap-1 text-amber-500">

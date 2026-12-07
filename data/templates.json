@@ -44,22 +44,22 @@
         {
           "platform": "facebook",
           "label": "Facebook",
-          "href": "/#contact"
+          "href": "https://www.facebook.com/"
         },
         {
           "platform": "linkedin",
           "label": "LinkedIn",
-          "href": "/#contact"
+          "href": "https://www.linkedin.com/"
         },
         {
           "platform": "twitter",
           "label": "Twitter",
-          "href": "/#contact"
+          "href": "https://x.com/"
         },
         {
           "platform": "instagram",
           "label": "Instagram",
-          "href": "/#contact"
+          "href": "https://www.instagram.com/"
         }
       ],
       "copyrightText": "© 2026 SwiftFreight. All Rights Reserved.",

@@ -174,7 +174,7 @@ export function Gallery({ data }: GalleryProps) {
             type="button"
             onClick={closeLightbox}
             aria-label="Close lightbox"
-            className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white transition-colors hover:bg-[var(--color-primary)]"
+            className="absolute right-4 top-4 z-20 flex h-11 w-11 items-center justify-center rounded-full bg-black/60 text-white transition-colors hover:bg-[var(--color-primary)]"
           >
             <FiX className="h-6 w-6" />
           </button>
@@ -186,14 +186,14 @@ export function Gallery({ data }: GalleryProps) {
               prevLightbox();
             }}
             aria-label="Previous image"
-            className="absolute left-3 sm:left-6 flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white transition-colors hover:bg-[var(--color-primary)]"
+            className="absolute left-3 sm:left-6 z-20 flex h-11 w-11 items-center justify-center rounded-full bg-black/60 text-white transition-colors hover:bg-[var(--color-primary)]"
           >
             <FiChevronLeft className="h-6 w-6" />
           </button>
 
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-4xl overflow-hidden rounded-2xl bg-[var(--color-primary-deep)]"
+            className="relative z-10 w-full max-w-4xl overflow-hidden rounded-2xl bg-[var(--color-primary-deep)]"
           >
             <div className="relative aspect-[16/10] w-full">
               <Image
@@ -216,7 +216,7 @@ export function Gallery({ data }: GalleryProps) {
               nextLightbox();
             }}
             aria-label="Next image"
-            className="absolute right-3 sm:right-6 flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white transition-colors hover:bg-[var(--color-primary)]"
+            className="absolute right-3 sm:right-6 z-20 flex h-11 w-11 items-center justify-center rounded-full bg-black/60 text-white transition-colors hover:bg-[var(--color-primary)]"
           >
             <FiChevronRight className="h-6 w-6" />
           </button>

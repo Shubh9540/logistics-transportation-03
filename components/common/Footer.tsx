@@ -140,14 +140,16 @@ export function Footer({ data }: FooterProps) {
 
             <div className="mt-5 flex items-center gap-2.5">
               {data.socialLinks.map((social, idx) => (
-                <Link
+                <a
                   key={`${social.platform}-${idx}`}
                   href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={social.label}
                   className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-white/80 transition-colors hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white"
                 >
                   {renderSocialIcon(social.platform)}
-                </Link>
+                </a>
               ))}
             </div>
           </div>
